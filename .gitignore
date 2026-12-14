@@ -1,0 +1,10 @@
+out/
+build/
+
+CMakeUserPresets.json
+
+.vscode/
+
+*.ppm
+
+Ray_Tracing_in_One_Weekend.pdf
